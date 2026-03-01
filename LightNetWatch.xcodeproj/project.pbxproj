@@ -1,0 +1,578 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		A8A14F0F2F54BDDB00A94772 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A8A14EF72F54BDDA00A94772 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A8A14EFE2F54BDDA00A94772;
+			remoteInfo = LightNetWatch;
+		};
+		A8A14F192F54BDDB00A94772 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A8A14EF72F54BDDA00A94772 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A8A14EFE2F54BDDA00A94772;
+			remoteInfo = LightNetWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A8A14EFF2F54BDDA00A94772 /* LightNetWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LightNetWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A8A14F0E2F54BDDB00A94772 /* LightNetWatchTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LightNetWatchTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A8A14F182F54BDDB00A94772 /* LightNetWatchUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LightNetWatchUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A8A14F012F54BDDA00A94772 /* LightNetWatch */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LightNetWatch;
+			sourceTree = "<group>";
+		};
+		A8A14F112F54BDDB00A94772 /* LightNetWatchTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LightNetWatchTests;
+			sourceTree = "<group>";
+		};
+		A8A14F1B2F54BDDB00A94772 /* LightNetWatchUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LightNetWatchUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A8A14EFC2F54BDDA00A94772 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A8A14F0B2F54BDDB00A94772 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A8A14F152F54BDDB00A94772 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A8A14EF62F54BDDA00A94772 = {
+			isa = PBXGroup;
+			children = (
+				A8A14F012F54BDDA00A94772 /* LightNetWatch */,
+				A8A14F112F54BDDB00A94772 /* LightNetWatchTests */,
+				A8A14F1B2F54BDDB00A94772 /* LightNetWatchUITests */,
+				A8A14F002F54BDDA00A94772 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A8A14F002F54BDDA00A94772 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A8A14EFF2F54BDDA00A94772 /* LightNetWatch.app */,
+				A8A14F0E2F54BDDB00A94772 /* LightNetWatchTests.xctest */,
+				A8A14F182F54BDDB00A94772 /* LightNetWatchUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A8A14EFE2F54BDDA00A94772 /* LightNetWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A8A14F222F54BDDB00A94772 /* Build configuration list for PBXNativeTarget "LightNetWatch" */;
+			buildPhases = (
+				A8A14EFB2F54BDDA00A94772 /* Sources */,
+				A8A14EFC2F54BDDA00A94772 /* Frameworks */,
+				A8A14EFD2F54BDDA00A94772 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A8A14F012F54BDDA00A94772 /* LightNetWatch */,
+			);
+			name = LightNetWatch;
+			packageProductDependencies = (
+			);
+			productName = LightNetWatch;
+			productReference = A8A14EFF2F54BDDA00A94772 /* LightNetWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A8A14F0D2F54BDDB00A94772 /* LightNetWatchTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A8A14F252F54BDDB00A94772 /* Build configuration list for PBXNativeTarget "LightNetWatchTests" */;
+			buildPhases = (
+				A8A14F0A2F54BDDB00A94772 /* Sources */,
+				A8A14F0B2F54BDDB00A94772 /* Frameworks */,
+				A8A14F0C2F54BDDB00A94772 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A8A14F102F54BDDB00A94772 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A8A14F112F54BDDB00A94772 /* LightNetWatchTests */,
+			);
+			name = LightNetWatchTests;
+			packageProductDependencies = (
+			);
+			productName = LightNetWatchTests;
+			productReference = A8A14F0E2F54BDDB00A94772 /* LightNetWatchTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A8A14F172F54BDDB00A94772 /* LightNetWatchUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A8A14F282F54BDDB00A94772 /* Build configuration list for PBXNativeTarget "LightNetWatchUITests" */;
+			buildPhases = (
+				A8A14F142F54BDDB00A94772 /* Sources */,
+				A8A14F152F54BDDB00A94772 /* Frameworks */,
+				A8A14F162F54BDDB00A94772 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A8A14F1A2F54BDDB00A94772 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A8A14F1B2F54BDDB00A94772 /* LightNetWatchUITests */,
+			);
+			name = LightNetWatchUITests;
+			packageProductDependencies = (
+			);
+			productName = LightNetWatchUITests;
+			productReference = A8A14F182F54BDDB00A94772 /* LightNetWatchUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A8A14EF72F54BDDA00A94772 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					A8A14EFE2F54BDDA00A94772 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					A8A14F0D2F54BDDB00A94772 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = A8A14EFE2F54BDDA00A94772;
+					};
+					A8A14F172F54BDDB00A94772 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = A8A14EFE2F54BDDA00A94772;
+					};
+				};
+			};
+			buildConfigurationList = A8A14EFA2F54BDDA00A94772 /* Build configuration list for PBXProject "LightNetWatch" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A8A14EF62F54BDDA00A94772;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A8A14F002F54BDDA00A94772 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A8A14EFE2F54BDDA00A94772 /* LightNetWatch */,
+				A8A14F0D2F54BDDB00A94772 /* LightNetWatchTests */,
+				A8A14F172F54BDDB00A94772 /* LightNetWatchUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A8A14EFD2F54BDDA00A94772 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A8A14F0C2F54BDDB00A94772 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A8A14F162F54BDDB00A94772 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A8A14EFB2F54BDDA00A94772 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A8A14F0A2F54BDDB00A94772 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A8A14F142F54BDDB00A94772 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A8A14F102F54BDDB00A94772 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A8A14EFE2F54BDDA00A94772 /* LightNetWatch */;
+			targetProxy = A8A14F0F2F54BDDB00A94772 /* PBXContainerItemProxy */;
+		};
+		A8A14F1A2F54BDDB00A94772 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A8A14EFE2F54BDDA00A94772 /* LightNetWatch */;
+			targetProxy = A8A14F192F54BDDB00A94772 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A8A14F202F54BDDB00A94772 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = L9R8QG9X2U;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A8A14F212F54BDDB00A94772 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = L9R8QG9X2U;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		A8A14F232F54BDDB00A94772 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = L9R8QG9X2U;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = PaulsPersonalProjects.LightNetWatch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A8A14F242F54BDDB00A94772 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = L9R8QG9X2U;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = PaulsPersonalProjects.LightNetWatch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A8A14F262F54BDDB00A94772 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = L9R8QG9X2U;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = PaulsPersonalProjects.LightNetWatchTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LightNetWatch.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LightNetWatch";
+			};
+			name = Debug;
+		};
+		A8A14F272F54BDDB00A94772 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = L9R8QG9X2U;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = PaulsPersonalProjects.LightNetWatchTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LightNetWatch.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LightNetWatch";
+			};
+			name = Release;
+		};
+		A8A14F292F54BDDB00A94772 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = L9R8QG9X2U;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = PaulsPersonalProjects.LightNetWatchUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = LightNetWatch;
+			};
+			name = Debug;
+		};
+		A8A14F2A2F54BDDB00A94772 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = L9R8QG9X2U;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = PaulsPersonalProjects.LightNetWatchUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = LightNetWatch;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A8A14EFA2F54BDDA00A94772 /* Build configuration list for PBXProject "LightNetWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A8A14F202F54BDDB00A94772 /* Debug */,
+				A8A14F212F54BDDB00A94772 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A8A14F222F54BDDB00A94772 /* Build configuration list for PBXNativeTarget "LightNetWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A8A14F232F54BDDB00A94772 /* Debug */,
+				A8A14F242F54BDDB00A94772 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A8A14F252F54BDDB00A94772 /* Build configuration list for PBXNativeTarget "LightNetWatchTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A8A14F262F54BDDB00A94772 /* Debug */,
+				A8A14F272F54BDDB00A94772 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A8A14F282F54BDDB00A94772 /* Build configuration list for PBXNativeTarget "LightNetWatchUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A8A14F292F54BDDB00A94772 /* Debug */,
+				A8A14F2A2F54BDDB00A94772 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A8A14EF72F54BDDA00A94772 /* Project object */;
+}
